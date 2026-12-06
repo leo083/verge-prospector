@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verge Prospector — a space exploration game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #04060f; color: #dfe8ff; font-family: system-ui, -apple-system, sans-serif; }
+  canvas { display: block; width: 1280px; height: 720px; background: #04060f; }
+  #below { width: 1280px; margin: 0 auto; padding: 10px 0 20px; }
+  #status { margin: 0 0 6px; font-size: 15px; color: #ffd75e; min-height: 20px; }
+  #log { font-size: 13px; line-height: 1.5; color: #9fb4d8; min-height: 120px; }
+  .log-sol { color: #6fd7ff; margin-right: 6px; }
+  .hint { font-size: 12px; color: #5f7398; margin-top: 8px; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="below">
+  <div id="status" role="status">Verge Prospector — press Enter to launch.</div>
+  <div id="log" aria-live="polite"></div>
+
+  <div class="hint">WASD / arrows thrust &middot; E scan &middot; F land / lift off &middot; T trade at a station &middot; click a world to set a nav target &middot; wheel zoom &middot; P pause &middot; M mute &middot; R restart</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
